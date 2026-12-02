@@ -1,15 +1,15 @@
 # Generated from a completed staging release; update through the sync workflow.
 cask "dockpipe-desktop-staging" do
-  version "0.6.41-staging.45546622637.1.eef1e3f58bb1"
+  version "0.6.42-staging.46821923182.1.321e2773e056"
 
   on_arm do
-    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.41-staging.45546622637.1.eef1e3f58bb1/dockpipe-desktop_0.6.41_darwin_arm64.zip"
-    sha256 "07e8dc4b55f353838adf4c5fc54bb617893e1ac85e6dab4dc3c990987daee1a8"
+    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.42-staging.46821923182.1.321e2773e056/dockpipe-desktop_0.6.42_darwin_arm64.zip"
+    sha256 "950a417a92245fe9896b98cff57d16fc94d413f84ea5d6da048e1502ae856ffa"
   end
 
   on_intel do
-    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.41-staging.45546622637.1.eef1e3f58bb1/dockpipe-desktop_0.6.41_darwin_amd64.zip"
-    sha256 "83877b346454abc50ef6b1b9d2bdba8a796673de4839afeb96b8295ef263bc3e"
+    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.42-staging.46821923182.1.321e2773e056/dockpipe-desktop_0.6.42_darwin_amd64.zip"
+    sha256 "b3b46481ee1093324bf37f297709e1004026498dfd6d782d457a88c798ef6770"
   end
 
   name "Dockpipe Desktop (staging)"
