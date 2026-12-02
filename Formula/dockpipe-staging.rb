@@ -2,19 +2,19 @@
 class DockpipeStaging < Formula
   desc "Run commands, packages, and workflows in isolated environments (staging)"
   homepage "https://github.com/Dockpipe-Industries/dockpipe"
-  version "0.6.41-staging.45546622637.1.eef1e3f58bb1"
+  version "0.6.42-staging.46821923182.1.321e2773e056"
   license "Apache-2.0"
 
   depends_on :macos
 
   on_arm do
-    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.41-staging.45546622637.1.eef1e3f58bb1/dockpipe_0.6.41_darwin_arm64.tar.gz"
-    sha256 "d2c50e33bca74629a7f5a726f1b1c08666faf526fd7584ef5a2645acb1b0ac49"
+    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.42-staging.46821923182.1.321e2773e056/dockpipe_0.6.42_darwin_arm64.tar.gz"
+    sha256 "05f3c33388a3f75e518977c78f248557ca113228ae3b9b4c09fca8050565f0d5"
   end
 
   on_intel do
-    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.41-staging.45546622637.1.eef1e3f58bb1/dockpipe_0.6.41_darwin_amd64.tar.gz"
-    sha256 "114190dc794da6bdcea93099cc711d2196f25c7de864a409f805d23f98ceda05"
+    url "https://packages.staging.dockpipe.com/packages/candidates/0.6.42-staging.46821923182.1.321e2773e056/dockpipe_0.6.42_darwin_amd64.tar.gz"
+    sha256 "6ceffabb2f0b542620181a9f099abb99f7b9e1865c12eed100aedef5b92d560d"
   end
 
   def install
