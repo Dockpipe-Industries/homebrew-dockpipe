@@ -1,5 +1,9 @@
 # homebrew-dockpipe agent guidance
 
+## Readable code
+
+Preserve blank lines between logical sections. Do not compress or remove spacing that aids readability.
+
 ## Dependent pull or merge requests
 
 Use the curated `dorkpipe-pr-stacks` skill to verify the chain, number its layers,
