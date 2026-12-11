@@ -20,6 +20,8 @@ on:
         type: string
   push:
     branches: [main, dev]
+  merge_group:
+    types: [checks_requested]
   pull_request:
     branches: [main, dev]
   schedule:
