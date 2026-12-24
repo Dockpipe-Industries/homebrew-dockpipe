@@ -27,6 +27,10 @@ on:
   schedule:
     - cron: '34 4 * * 3'
 
+concurrency:
+  group: ${{ github.workflow }}-codeql-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   analyze:
     name: Analyze (${{ matrix.language }})
